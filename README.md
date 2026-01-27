@@ -104,3 +104,6 @@ zig build run -- <openapi-url> <output-folder>
 ## License
 
 MIT
+
+
+Examples:
