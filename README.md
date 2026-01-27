@@ -106,4 +106,4 @@ zig build run -- <openapi-url> <output-folder>
 MIT
 
 
-Examples:
+Examples: 2
